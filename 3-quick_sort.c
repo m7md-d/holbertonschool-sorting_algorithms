@@ -20,7 +20,7 @@ void quick_sort_helper(int *array, size_t size, size_t low, size_t high)
 
 	for (i = low; i < high; i++)
 	{
-		if (array[i] < pivot)
+		if (array[i] <= pivot)
 		{
 			if (i != j)
 			{
@@ -41,7 +41,7 @@ void quick_sort_helper(int *array, size_t size, size_t low, size_t high)
 	}
 	if (j > 0 && low < j - 1)
 		quick_sort_helper(array, size, low, j - 1);
-	
+
 	if (j + 1 < high)
 		quick_sort_helper(array, size, j + 1, high);
 }
